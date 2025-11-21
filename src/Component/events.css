@@ -1,0 +1,113 @@
+/* Container */
+.events-container {
+  width: 100vw;
+  min-height: 100vh;
+  padding: 2rem 2rem;
+  font-family: 'Arial', sans-serif;
+  background-color: #111; /* black background */
+  color: #fff; /* white text */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* Page title */
+.events-title {
+  font-size: 2.4rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #00bfff; /* blue title */
+}
+
+/* Grid layout */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  width: 100%;
+  max-width: 1400px;
+}
+
+/* Event cards */
+.event-card {
+  background-color: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+  width: 100%;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 35px rgba(0,0,0,0.7);
+  background-color: #007acc;
+}
+
+.event-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #00bfff;
+}
+
+.event-date {
+  font-size: 0.95rem;
+  color: #ccc;
+  margin-bottom: 0.8rem;
+}
+
+.event-card p {
+  font-size: 1rem;
+  color: #ddd;
+  margin-bottom: 1rem;
+}
+
+/* Buttons */
+.event-btn, .back-btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.event-btn {
+  background-color: #00bfff;
+  color: #111;
+}
+
+.event-btn:hover {
+  background-color: #007acc;
+  transform: scale(1.05);
+}
+
+.back-btn {
+  background-color: #111;
+  color: white;
+  border: 2px solid #00bfff;
+  margin-top: 2rem;
+}
+
+.back-btn:hover {
+  background-color: #333;
+  transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .events-title { font-size: 2rem; }
+  .event-card h3 { font-size: 1.2rem; }
+  .event-card p { font-size: 0.95rem; }
+}
+
+@media (max-width: 768px) {
+  .events-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+}
+
+@media (max-width: 480px) {
+  .events-title { font-size: 1.6rem; }
+  .events-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .event-card { padding: 1rem; }
+}

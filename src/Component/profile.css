@@ -1,0 +1,247 @@
+/* Base layout */
+
+.app {
+  background: #f6f8f6;
+  color: #111;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Top Bar */
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  padding-bottom: 8px;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  background: #f6f8f6;
+}
+
+.icon-wrapper,
+.settings-wrapper {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon-btn {
+  width: 48px;
+  height: 48px;
+  border: none;
+  background: transparent;
+}
+
+.title {
+  flex: 1;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Content Wrapper */
+
+.content {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Profile Header */
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-pic-wrapper {
+  position: relative;
+}
+
+.profile-pic {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+}
+
+.edit-pic-btn {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  background: #13ec13;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.profile-info {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.profile-name {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.profile-username {
+  color: gray;
+}
+
+/* Progress Card */
+
+.progress-card p {
+  font-size: 14px;
+}
+
+.bold {
+  font-weight: 700;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.progress-bar {
+  width: 100%;
+  background: #ddd;
+  height: 8px;
+  border-radius: 20px;
+  margin-top: 4px;
+}
+
+.progress-fill {
+  background: #13ec13;
+  height: 100%;
+  border-radius: 20px;
+}
+
+/* Cards */
+
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.edit-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #13ec1320;
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: none;
+  color: #13ec13;
+}
+
+/* Info rows */
+
+.info-row {
+  display: flex;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.info-left {
+  display: flex;
+  gap: 12px;
+}
+
+.info-icon {
+  width: 48px;
+  height: 48px;
+  background: #eee;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.info-label {
+  color: gray;
+  font-size: 14px;
+}
+
+.info-value {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Interests */
+
+.interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  background: #13ec1320;
+  padding: 4px 16px;
+  border-radius: 16px;
+  color: #13ec13;
+  font-size: 14px;
+}
+
+/* Activity Section */
+
+.activity-item {
+  display: flex;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.activity-thumbnail {
+  width: 80px;
+  height: 80px;
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.activity-status {
+  font-size: 12px;
+  color: gray;
+}
+
+.activity-title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.activity-location {
+  font-size: 14px;
+  color: gray;
+}
+
+/* Material Icons */
+
+.material-symbols-outlined {
+  font-variation-settings: 
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+}

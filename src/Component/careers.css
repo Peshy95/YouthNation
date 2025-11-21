@@ -1,0 +1,109 @@
+/* Container full width */
+.careers-container {
+  width: 100vw;
+  min-height: 100vh;
+  padding: 2rem 2rem;
+  font-family: 'Arial', sans-serif;
+  background-color: #fdfdfd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* Page title */
+.careers-title {
+  font-size: 2.4rem;
+  margin-bottom: 2rem;
+  color: #111;
+  text-align: center;
+}
+
+/* Grid layout for careers */
+.careers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  width: 100%;
+  max-width: 1400px;
+}
+
+/* Career cards */
+.career-card {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  width: 100%;
+}
+
+.career-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 35px rgba(0,0,0,0.12);
+}
+
+.career-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #111;
+}
+
+.career-location {
+  font-size: 0.95rem;
+  color: #777;
+  margin-bottom: 0.8rem;
+}
+
+.career-card p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+/* Buttons */
+.career-btn, .back-btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.career-btn {
+  background-color: #ff6b3d;
+  color: white;
+}
+
+.career-btn:hover {
+  background-color: #e65a2d;
+}
+
+.back-btn {
+  background-color: #111;
+  color: white;
+  margin-top: 2rem;
+}
+
+.back-btn:hover {
+  background-color: #333;
+  transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .careers-title { font-size: 2rem; }
+  .career-card h3 { font-size: 1.2rem; }
+  .career-card p { font-size: 0.95rem; }
+}
+
+@media (max-width: 768px) {
+  .careers-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+}
+
+@media (max-width: 480px) {
+  .careers-title { font-size: 1.6rem; }
+  .careers-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .career-card { padding: 1rem; }
+}
